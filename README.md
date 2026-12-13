@@ -13,7 +13,7 @@ Ruby binding for Apple's AVFoundation camera capture on macOS / Apple Silicon. E
 Install from source:
 
 ```bash
-git clone https://github.com/bash0C7/rb-av-foundation-mac.git
+git clone https://github.com/minishibakobo/rb-av-foundation-mac.git
 cd rb-av-foundation-mac
 bundle install
 bundle exec rake compile

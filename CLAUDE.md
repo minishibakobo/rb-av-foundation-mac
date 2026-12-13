@@ -65,8 +65,8 @@ Library only. Interactive checks via `bundle exec rake console`. `examples/snaps
 
 ## Related projects
 
-- `~/dev/src/github.com/bash0C7/swift_gem` — scaffold/Mkmf framework
-- `~/dev/src/github.com/bash0C7/rb-vision-mac` — static-image Vision sibling
+- `~/dev/src/github.com/minishibakobo/swift_gem` — scaffold/Mkmf framework
+- `~/dev/src/github.com/minishibakobo/rb-vision-mac` — static-image Vision sibling
 - `~/dev/src/github.com/bash0C7/camera-daemon` — persistent-session consumer; parses `devices` as three tab-separated fields
 
 ## Environment requirements

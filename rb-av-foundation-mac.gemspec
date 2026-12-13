@@ -10,12 +10,12 @@ Gem::Specification.new do |spec|
 
   spec.summary = "Native Apple AVFoundation camera capture for Ruby on macOS"
   spec.description = "Enumerates cameras and captures frames to JPEG or HEIC files through Apple's AVFoundation framework, including Continuity Camera, as one-shot snapshots or from a persistent capture session. Built on swift_gem."
-  spec.homepage = "https://github.com/bash0C7/rb-av-foundation-mac"
+  spec.homepage = "https://github.com/minishibakobo/rb-av-foundation-mac"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 4.0"
 
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = "https://github.com/bash0C7/rb-av-foundation-mac"
+  spec.metadata["source_code_uri"] = "https://github.com/minishibakobo/rb-av-foundation-mac"
 
   gemspec = File.basename(__FILE__)
   spec.files = IO.popen(%w[git ls-files -z], chdir: __dir__, err: IO::NULL) do |ls|
